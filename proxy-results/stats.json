@@ -1,0 +1,9 @@
+{
+  "updated": "2026-04-14 00:59:48",
+  "alive": 0,
+  "total": 580,
+  "sources": [
+    {"url":"https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt","total":580,"alive":0},
+    {"url":"https://raw.githubusercontent.com/hiddify/hiddify-app/refs/heads/main/test.configs/mahsa","total":0,"alive":0}
+  ]
+}
